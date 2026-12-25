@@ -1,4 +1,3 @@
-# crimson_eye.py
 # crimson_eye.py -- Crimson Ripple Eye (~30s Extended Story Edition & Synced Audio)
 import argparse
 import threading
